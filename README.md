@@ -6,7 +6,7 @@ Five templates a support lead can copy today. Each one comes empty and filled in
 |---|---|---|
 | [SOP template](sop-template.md) | You write down one task | [Word](word/sop-template.docx) |
 | [Customer service SOP examples](customer-service-sop-examples.md) | You need a start for five common tickets | [Word](word/customer-service-sop-examples.docx) |
-| [Escalation matrix](escalation-matrix-template.md) | Nobody is sure who takes a hard ticket | [Word](word/escalation-matrix-template.docx) |
+| [Escalation matrix](escalation-matrix-template.md) | Nobody is sure who takes a hard ticket | [PowerPoint](powerpoint/escalation-matrix-template.pptx), [Excel](excel/escalation-matrix-template.xlsx), [Word](word/escalation-matrix-template.docx) |
 | [Handover document](handover-document-template.md) | Someone leaves or changes teams | [Word](word/handover-document-template.docx) |
 | [Job shadowing plan](job-shadowing-template.md) | A new colleague starts | [Word](word/job-shadowing-template.docx) |
 

@@ -18,4 +18,4 @@ This example is made up. The team of 12, the limits and the times are examples. 
 | 3 | A refund over $500, a legal question or a problem for many customers | Support lead | 1 working hour | The level 2 note, plus the decision that is needed |
 | Out of hours | The service is down for many customers | Agent on call | 30 minutes | The same note, plus the status page link |
 
-Word file: [word/escalation-matrix-template.docx](word/escalation-matrix-template.docx). How to choose levels and times: https://getgaldo.com/guides/escalation-matrix-template
+Files: [PowerPoint](powerpoint/escalation-matrix-template.pptx), [Excel](excel/escalation-matrix-template.xlsx) and [Word](word/escalation-matrix-template.docx). How to choose levels and times: https://getgaldo.com/guides/escalation-matrix-template
