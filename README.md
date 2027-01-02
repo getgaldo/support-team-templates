@@ -1,6 +1,6 @@
 # Free templates for support teams
 
-Six templates a support lead can copy today. No sign-up.
+Eight templates a support lead can copy today. No sign-up.
 
 | Template | Use it when | Files |
 |---|---|---|
@@ -9,6 +9,8 @@ Six templates a support lead can copy today. No sign-up.
 | [Escalation matrix](escalation-matrix-template.md) | Nobody is sure who takes a hard ticket | [PowerPoint](powerpoint/escalation-matrix-template.pptx), [Excel](excel/escalation-matrix-template.xlsx), [Word](word/escalation-matrix-template.docx) |
 | [Handover document](handover-document-template.md) | Someone leaves or changes teams | [Word](word/handover-document-template.docx) |
 | [Offboarding checklist](support-agent-offboarding-checklist.md) | A support agent leaves and you need the steps by day | [Word](word/support-agent-offboarding-checklist.docx) |
+| [Shift handover sheet](shift-handover-template.md) | Your shift ends and some tickets cannot wait | [Word](word/shift-handover-template.docx) |
+| [Troubleshooting guide](troubleshooting-guide-template.md) | Someone solved a hard ticket and you want to keep how | [Word](word/troubleshooting-guide-template.docx) |
 | [Job shadowing plan](job-shadowing-template.md) | A new colleague starts | [Word](word/job-shadowing-template.docx) |
 
 ![Escalation matrix example for a made-up support team of 12](pictures/escalation-matrix-example.png)
